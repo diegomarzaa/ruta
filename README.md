@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/Account-none-5c6bc0" alt="No account">
   </p>
   <p><strong><a href="https://github.com/diegomarzaa/ruta/releases/download/v1.0.0/Ruta-v1.0.apk">Download Ruta 1.0</a></strong> · <a href="https://github.com/diegomarzaa/ruta/releases">All releases</a></p>
-  <p><img src="docs/ruta-band.gif" width="320" alt="A Xiaomi Smart Band showing a Ruta roundabout alert, then the same alert and later turns in band format"></p>
+  <p><img src="docs/ruta-band.gif" width="320" alt="Band animation: a short turn alert, then the full instruction, then later turns"></p>
 </div>
 
 Ruta uses the phone’s location, asks OpenStreetMap routers for a route, and posts a short notification for the next turn. It does not talk to the watch directly. If the band or watch already shows phone notifications, through its companion app or through the watch itself, it can show that turn and vibrate. The wearable keeps its official firmware and its usual connection.
