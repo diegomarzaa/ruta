@@ -142,7 +142,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="The phone calculates the route. Mi Fitness forwards turn alerts to the band while the phone is locked."
+            android:text="The phone calculates the route. Any band or watch that shows phone notifications can display the next turn."
             android:textColor="#888888"
             android:textSize="14sp" />
 

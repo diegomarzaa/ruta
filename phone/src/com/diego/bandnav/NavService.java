@@ -648,7 +648,7 @@ public class NavService extends Service implements LocationListener {
         sendBroadcast(update);
     }
 
-    /** Sends an alert to the band. Alternates two ids so Mi Fitness always sees a new notification. */
+    /** Sends a turn alert. Alternates two ids so a companion app always sees a new notification. */
     private void band(BandPlanner.Message message) {
         if (message == null) return;
         Log.i(TAG, "band " + message.kind + (bandMuted ? " (muted)" : "") + ": "
@@ -711,12 +711,12 @@ public class NavService extends Service implements LocationListener {
     private void createChannels() {
         NotificationChannel ongoing = new NotificationChannel(
                 CHANNEL, "Navigation in progress", NotificationManager.IMPORTANCE_LOW);
-        ongoing.setDescription("Distance and next turn on the phone. Mi Fitness does not forward this notification.");
+        ongoing.setDescription("Distance and next turn on the phone. This ongoing notification stays on the phone.");
         ongoing.setShowBadge(false);
         notifications.createNotificationChannel(ongoing);
         NotificationChannel turn = new NotificationChannel(
                 TURN_CHANNEL, "Turn alerts", NotificationManager.IMPORTANCE_HIGH);
-        turn.setDescription("Next turn, approach, reroute and arrival. Mi Fitness forwards these to the band.");
+        turn.setDescription("Next turn, approach, reroute and arrival. A connected band or watch can show these alerts.");
         turn.enableVibration(true);
         notifications.createNotificationChannel(turn);
     }

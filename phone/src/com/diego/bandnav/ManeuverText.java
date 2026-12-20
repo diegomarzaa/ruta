@@ -3,7 +3,7 @@ package com.diego.bandnav;
 final class ManeuverText {
     private ManeuverText() {}
 
-    /** Maneuvers that are not worth a band alert: name changes and plain "keep going". */
+    /** Maneuvers that are not worth a wearable alert: name changes and plain "keep going". */
     static boolean silent(Step step) {
         String type = step.type;
         String modifier = step.modifier;
@@ -34,7 +34,7 @@ final class ManeuverText {
         }
     }
 
-    /** Short upper-case word so the turn is readable even if the band font lacks arrows. */
+    /** Short upper-case word so the turn is readable even if the watch font lacks arrows. */
     static String word(Step step) {
         String type = step.type;
         if ("arrive".equals(type)) return "ARRIVE";

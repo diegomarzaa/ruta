@@ -1,6 +1,6 @@
 package com.diego.bandnav;
 
-/** Decides which band alert to send and when. No Android code, so it runs in desktop tests. */
+/** Decides which wearable alert to send and when. No Android code, so it runs in desktop tests. */
 final class BandPlanner {
     static final int MAX_TITLE = 32;
     static final int MAX_TEXT = 120;
