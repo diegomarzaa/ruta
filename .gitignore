@@ -1,0 +1,10 @@
+build-phone/
+*.apk
+*.apk.idsig
+*.sha256
+debug.keystore
+release.keystore
+release.pass
+IMPLEMENTATION.md
+REVIEW-opus.md
+.DS_Store
